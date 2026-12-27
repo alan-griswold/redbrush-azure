@@ -1,0 +1,25 @@
+# Secrets and credentials
+.env
+.env.*
+*.pem
+*.pfx
+*.key
+*.p12
+secrets/
+*secret*
+*credential*
+
+# Parameter files that may hold passwords (commit only *.example versions)
+*.local.json
+*.local.bicepparam
+*.parameters.local.json
+
+# Azure CLI and tool state
+.azure/
+*.tfstate*
+
+# Editors and OS
+.vscode/settings.json
+.idea/
+.DS_Store
+Thumbs.db
