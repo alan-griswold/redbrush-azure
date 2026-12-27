@@ -32,5 +32,4 @@ Redbrush Systems is a 50-person defense subcontractor moving from on-premises to
 - [Tagging standard](docs/tagging-standard.md)
 - [Decision log](docs/decisions.md)
 
-## Skills demonstrated
-_Fill this in as each phase ships._
+
