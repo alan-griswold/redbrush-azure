@@ -16,4 +16,6 @@ Every resource group must have these tags. Resources inherit them from their res
 - A resource group without all three tags gets denied by policy.
 
 ## Why these three
-_Write a sentence or two: what question does each tag answer for the business?_
+- `env`, `prod`, and `dev` tags exist to separate production and test environments.
+- `owner` names the person accountable for a resource: who to contact when it breaks, costs more than expected, triggers a security alert, or looks abandoned.
+- `cost-center` determines which department is financially responsible, so spending can be reported and charged back by team.
