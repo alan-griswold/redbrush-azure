@@ -1,17 +1,17 @@
 # Phase 0: Setup
 
 ## Requirements
-- [ ] Public repo with README, `docs/`, `infra/`, `scripts/`, `.gitignore`, decision log
-- [ ] Naming standard documented
-- [ ] Tagging standard documented
-- [ ] Primary and disaster recovery regions chosen and recorded (ADR-001)
-- [ ] Monthly budget with alerts at $10, $25, $50 (actual) and one forecast alert
-- [ ] Action group sends alerts to email and the Azure mobile app
-- [ ] Tools installed: Azure CLI, Bicep, VS Code Bicep extension, gitleaks
-- [ ] Credit expiry date confirmed under Cost Management → Credits
+- [X] Public repo with README, `docs/`, `infra/`, `scripts/`, `.gitignore`, decision log
+- [X] Naming standard documented
+- [X] Tagging standard documented
+- [X] Primary and disaster recovery regions chosen and recorded (ADR-001)
+- [X] Monthly budget with alerts at $10, $25, $50 (actual) and one forecast alert
+- [X] Action group sends alerts to email and the Azure mobile app
+- [X] Tools installed: Azure CLI, Bicep, VS Code Bicep extension, gitleaks
+- [X] Credit expiry date confirmed under Cost Management → Credits
 
 ## Acceptance tests
-- [ ] Repo is public and the README explains the project
+- [X] Repo is public and the README explains the project
 - [ ] Action group **Test** button reaches my phone
 - [ ] `gitleaks detect` finds nothing
 
