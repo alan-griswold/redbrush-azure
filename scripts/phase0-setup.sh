@@ -2,11 +2,11 @@
 # Phase 0: Redbrush setup — management group, resource groups, cost alerts.
 # Run in Azure Cloud Shell (bash). Expects to be signed in to the right subscription.
 # Safe to re-run: existing items are updated, not duplicated.
-# The budget itself was created in the portal (see the end of this file).
 
 set -euo pipefail
 
 O=$(az account show --query user.name -o tsv)   # signed-in user: owner tag and alert recipient
+O=${O#live.com#}   # personal Microsoft accounts come back as "live.com#you@example.com"; strip the prefix
 PRIMARY="southcentralus"
 DR="northcentralus"
 SUB_ID=$(az account show --query id -o tsv)
@@ -37,17 +37,10 @@ az monitor action-group create -g rg-shared-prod-scus-01 -n ag-cost-alerts --sho
   --action azureapppush notify-push $O \
   --tags env=prod owner=$O cost-center=cc-shared -o table
 
-# --- Checks -------------------------------------------------------------
-az account management-group show --name mg-redbrush --expand -o table
-az group list --query "[].{Name:name, Location:location, Env:tags.env, CC:tags.\"cost-center\"}" -o table
-
-# --- Budget (done in the portal) ----------------------------------------
-# Cost Management > Budgets > Scope: Azure subscription 1 > Add
-#   Name: budget-redbrush-monthly   Reset: monthly   Amount: $50
-#   Alerts: actual 20% / 50% / 100%, forecasted 100%
-#   Action group: ag-cost-alerts
-# Must be scoped to the subscription: billing-account budgets can only email.
-# for CLI az has no clean budget command that supports action groups, so this
+# --- Budget -------------------------------------------------------------
+# Scoped to the subscription: billing-account budgets can only email,
+# subscription budgets can trigger the action group.
+# az has no clean budget command that supports action groups, so this
 # calls the Azure Resource Manager API directly with az rest.
 AG_ID=$(az monitor action-group show -g rg-shared-prod-scus-01 -n ag-cost-alerts --query id -o tsv)
 START=$(date -u +%Y-%m-01)T00:00:00Z   # budgets must start on the 1st of a month
