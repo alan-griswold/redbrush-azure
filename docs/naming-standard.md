@@ -30,6 +30,7 @@ Example: `rg-data-prod-scus-01`
 
 | Resource | Abbreviation |
 |---|---|
+| group | `grp` |
 | Management group | `mg` |
 | Resource group | `rg` |
 | Virtual network | `vnet` |
