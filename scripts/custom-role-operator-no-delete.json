@@ -1,0 +1,14 @@
+{
+  "Name": "Redbrush Operator (No Delete)",
+  "Description": "Manage all resources but cannot delete them or change access. For IT admins.",
+  "Actions": ["*"],
+  "NotActions": [
+    "*/delete",
+    "Microsoft.Authorization/*/write",
+    "Microsoft.Authorization/*/delete",
+    "Microsoft.Authorization/elevateAccess/action"
+  ],
+  "DataActions": [],
+  "NotDataActions": [],
+  "AssignableScopes": ["/providers/Microsoft.Management/managementGroups/mg-redbrush"]
+}
