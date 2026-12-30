@@ -9,8 +9,8 @@ Redbrush Systems is a 50-person defense subcontractor moving from on-premises to
 
 | Phase | Topic | Status |
 |---|---|---|
-| 0 | Setup: repo, standards, cost controls | In progress |
-| 1 | Identity and governance | Not started |
+| 0 | Setup: repo, standards, cost controls | Done |
+| 1 | Identity and governance | Done |
 | 2 | Storage | Not started |
 | 3 | Compute | Not started |
 | 4 | Networking | Not started |
@@ -31,5 +31,6 @@ Redbrush Systems is a 50-person defense subcontractor moving from on-premises to
 - [Naming standard](docs/naming-standard.md)
 - [Tagging standard](docs/tagging-standard.md)
 - [Decision log](docs/decisions.md)
+- [Architecture](docs/architecture.md)
 
 
