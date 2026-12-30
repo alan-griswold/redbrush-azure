@@ -2,19 +2,6 @@
 
 One entry per meaningful design choice. Newest at the bottom.
 
-## Template
-
-```
-## ADR-000: Title
-Date:
-Status: Accepted / Replaced by ADR-xxx
-
-Context: What problem or requirement forced a decision?
-Options considered:
-Decision:
-Why:
-Trade-offs: What this costs or gives up.
-```
 
 ---
 
@@ -54,14 +41,14 @@ Primary: South Central US. Disaster recovery: North Central US.
 - Running two regions costs more (replication, standby resources) and adds complexity. Failover isn't automatic and must be tested (Phase 5).
 - Using the pair ties DR to North Central US; switching later means losing the pairing benefits.
 ## ADR-002: Naming and tagging standard
-Date:
+Date: 12/29/2026
 Status: Accepted
 
-Context:
-Options considered:
+Context: As Redbrush migrates to Azure, resources will be created by several departments across multiple regions and environments. To ensure proper categorization of resources, a shared naming and tagging standard is required before anything is built, so it can be enforced by policy from the start. 
+Options considered: no standard, a custom scheme, CAF abbreviations.
 Decision: CAF abbreviations and three required tags. See the naming and tagging standards.
-Why:
-Trade-offs:
+Why: readable at a glance, industry standard, and enforceable by policy 
+Trade-offs: someone has to keep standard up to date, names can get long, and storage accounts need an exception(because of the naming requirements).
 
 ## ADR-003: Cost controls
 Date:
