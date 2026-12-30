@@ -30,30 +30,6 @@ A public GitHub repo that can rebuild the whole environment from code, with:
 - **3 → 4:** Compute starts on a basic network that I then redesign and lock down, including closing public access to storage. VMs can't move between VNets, so this forces a rebuild from Bicep.
 - **4 → 5:** I monitor what I built, break it, and recover it.
 
-## The loop for every phase
-1. **Watch** the course sections.
-2. **Design** from the company's requirements. Decide what to build myself.
-3. **Build** in the portal, then in code where it fits.
-4. **Break** something, predict the result, then fix it.
-5. **Publish** to the repo, then do practice questions on that topic.
-
-## Timeline
-Free trial credit expires around **Jan 15**. Confirm under Cost Management → Credits.
-
-| Dates | Work |
-|---|---|
-| Dec 26 | Phase 0 |
-| Dec 27 | Phase 1 (start Entra ID P2 trial first) |
-| Dec 28 | Phase 2 |
-| Dec 29 – Jan 2 | Phase 3 |
-| Jan 3 – 7 | Phase 4 |
-| Jan 8 – 11 | Phase 5 |
-| Jan 12 – 14 | Buffer, then tear down and rebuild from Bicep |
-| After Jan 15 | Capstone and stretch items on pay-as-you-go |
-
-**Checkpoint on Jan 5:** if I haven't started networking, skip ahead to networking and monitoring while the credit lasts.
-
-One day off a week. Finishing the project does not mean I'm exam-ready.
 
 ## Cost guardrails
 - Upgrade to pay-as-you-go **before** the credit expires, or everything gets disabled.
@@ -68,14 +44,3 @@ One day off a week. Finishing the project does not mean I'm exam-ready.
 - No passwords or keys in parameter files. `.gitignore` blocks secrets.
 - Run gitleaks before every push.
 
-## Exam-only checklist
-Things AZ-104 tests that this project won't build. Cover them with Tutorials Dojo and Microsoft Learn.
-- Every storage redundancy option and what each survives
-- Identity-based access for Azure Files
-- AzCopy and Storage Explorer details
-- Site Recovery reports and alerts
-- Availability sets vs. zones
-- Add more as practice tests reveal gaps
-
-## Exam readiness
-Book AZ-104 when Tutorials Dojo timed exams are in the mid-80s twice in a row and Microsoft's free Practice Assessment is 80% or higher.
