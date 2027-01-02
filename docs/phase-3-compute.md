@@ -90,4 +90,3 @@ az vm start      -g rg-app-prod-scus-01 -n vm-tracker-prod-scus-01
 - **Run Command scripts run in `sh` (dash), not bash,** so bash-only syntax fails with "Bad substitution."
 - **A quiet command hides what happened.** Printing the token length and HTTP status showed access worked and the container was simply empty.
 - **Deleting a VM deletes its system-assigned identity but not the identity's role assignments.**
-- **Redundancy isn't backup.** Synchronized copies replicate deletions and corruption; only point-in-time backups undo them.
